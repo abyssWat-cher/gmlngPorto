@@ -1,0 +1,16 @@
+/* ==========================================================================
+   PEMBERITAHUAN PENGEMBANG: STYLESHEET UTAMA (styles.css)
+   ==========================================================================
+   Ini adalah titik masuk CSS utama. Mengimpor modul stylesheet yang dipisah
+   berdasarkan tujuan fungsional agar kode bersih dan mudah dikelola:
+   
+   1. css/variables.css  - Warna (Tema Terang/Gelap), Font, Bayangan, Radius
+   2. css/base.css       - Reset CSS, Tipografi Global, Batas Kontainer
+   3. css/components.css - Elemen UI Reusable (Tombol, Kartu, Badge, Modal, Form)
+   4. css/sections.css   - Tata Letak Bagian Spesifik (Header, Hero, Tentang, Kontak, Footer)
+   ========================================================================== */
+
+@import url('css/variables.css');
+@import url('css/base.css');
+@import url('css/components.css');
+@import url('css/sections.css');

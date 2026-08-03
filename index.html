@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Surya Gumilang Saputra | Portfolio Teknik Industri & Remote HR</title>
+  <meta name="description"
+    content="Portofolio Surya Gumilang Saputra - Mahasiswa Teknik Industri ITENAS, Praktisi Remote HR, 5S Process Improvement dan Data Analytics.">
+
+  <!-- ==================== IMPOR FONT GOOGLE (Inter & Poppins) ==================== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- ==================== STYLESHEET UTAMA (Mengimpor modul CSS) ==================== -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ==========================================================================
+       HEADER & NAVIGASI UTAMA
+       ========================================================================== -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <!-- Logo Brand -->
+      <a href="#hero" class="nav-brand">
+        <span>Surya Gumilang</span>
+        <span class="brand-dot"></span>
+      </a>
+
+      <!-- Menu Navigasi Desktop & Mobile -->
+      <nav class="nav-links" id="nav-links">
+        <a href="#about" class="nav-link" data-i18n="navAbout">Tentang</a>
+        <a href="#skills" class="nav-link" data-i18n="navSkills">Keahlian</a>
+        <a href="#projects" class="nav-link" data-i18n="navProjects">Proyek</a>
+        <a href="#experience" class="nav-link" data-i18n="navExperience">Pengalaman</a>
+        <a href="#education" class="nav-link" data-i18n="navEducation">Pendidikan</a>
+        <a href="#awards" class="nav-link" data-i18n="navAwards">Penghargaan</a>
+        <a href="#contact" class="nav-link" data-i18n="navContact">Kontak</a>
+      </nav>
+
+      <!-- Tombol Opsi Bahasa, Pengubah Tema (Dark/Light) & Menu Mobile -->
+      <div class="nav-actions">
+        <!-- Tombol Toggle Bahasa (ID / EN) -->
+        <button class="lang-toggle-btn" id="lang-toggle" aria-label="Ganti Bahasa / Switch Language" title="Ganti Bahasa / Switch Language">
+          <span id="lang-text">ID</span>
+        </button>
+
+        <!-- Tombol Toggle Tema Gelap / Terang -->
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Ganti Tema Terang dan Gelap" title="Ganti Tema">
+          <svg class="sun-icon" viewBox="0 0 24 24">
+            <path
+              d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 13h2c.55 0 1-.45 1-1s-.45-1-1-1H2c-.55 0-1 .45-1 1s.45 1 1 1zm18 0h2c.55 0 1-.45 1-1s-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1zM11 2v2c0 .55.45 1 1 1s1-.45 1-1V2c0-.55-.45-1-1-1s-1 .45-1 1zm0 18v2c0 .55.45 1 1 1s1-.45 1-1v-2c0-.55-.45-1-1-1s-1 .45-1 1zM5.99 4.58c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41L5.99 4.58zm12.37 12.37c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41l-1.06-10.96c.39-.39.39-1.03 0-1.41s-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06zM7.05 18.36c.39-.39.39-1.03 0-1.41s-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06z" />
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24">
+            <path
+              d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9c0-.46-.04-.92-.1-1.36-.98 1.37-2.58 2.26-4.4 2.26-2.98 0-5.4-2.42-5.4-5.4 0-1.81.89-3.42 2.26-4.4-.44-.06-.9-.1-1.36-.1z" />
+          </svg>
+        </button>
+
+        <!-- Tombol Hamburger Menu Mobile -->
+        <button class="mobile-toggle-btn" id="mobile-toggle" aria-label="Buka Menu Navigasi">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       KONTEN UTAMA HALAMAN
+       ========================================================================== -->
+  <main>
+
+    <!-- ==================== BAGIAN HERO (PERKENALAN UTAMA) ==================== -->
+    <section class="section hero-section" id="hero">
+      <div class="container hero-grid">
+        <!-- Teks Introduksi Hero -->
+        <div class="hero-content">
+          <div class="hero-badge-container">
+            <span class="badge" data-i18n="heroTag1">Teknik Industri</span>
+            <span class="badge" data-i18n="heroTag2">Remote HR Specialist</span>
+          </div>
+
+          <h1 class="hero-name">Surya Gumilang Saputra</h1>
+
+          <div class="hero-title">
+            <span data-i18n="heroTitle">Praktisi Process Improvement & Data Analytics</span>
+          </div>
+
+          <p class="hero-desc" data-i18n="heroDesc">
+            Mahasiswa Teknik Industri ITENAS yang memiliki ketertarikan tinggi pada perbaikan proses berkelanjutan (metodologi 5S &
+            reduksi waktu setup Lean), manajemen operasional, dan pengambilan keputusan berbasis data menggunakan Python dan analisis statistik.
+          </p>
+
+          <!-- Tombol Aksi (Call to Action) -->
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span data-i18n="btnViewProjects">Lihat Proyek</span>
+              <svg class="btn-icon" viewBox="0 0 24 24">
+                <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary" data-i18n="btnContactMe">Hubungi Saya</a>
+            <button class="btn btn-secondary copy-btn" data-copy="sgumilang70@gmail.com">
+              <svg class="btn-icon" viewBox="0 0 24 24">
+                <path
+                  d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z" />
+              </svg>
+              <span data-i18n="btnCopyEmail">Salin Email</span>
+            </button>
+          </div>
+
+          <!-- Kontak Cepat -->
+          <div class="hero-contacts">
+            <span class="contact-item">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+              </svg>
+              <span data-i18n="heroLocation">Bandung, Jawa Barat</span>
+            </span>
+            <a href="mailto:sgumilang70@gmail.com" class="contact-item">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+              </svg>
+              sgumilang70@gmail.com
+            </a>
+            <a href="https://linkedin.com/in/surya-gumilang" target="_blank" rel="noopener" class="contact-item">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.7a1.62 1.62 0 1 0 0 3.24 1.62 1.62 0 0 0 0-3.24z" />
+              </svg>
+              Profil LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <!-- Kartu Statistik & Profil Samping -->
+        <div class="hero-card">
+          <div class="profile-avatar-wrapper">
+            <div class="avatar-box">SG</div>
+            <div class="avatar-info">
+              <h3>Surya Gumilang S.</h3>
+              <p>Teknik Industri ITENAS '27</p>
+            </div>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-item">
+              <div class="stat-number">2+</div>
+              <div class="stat-label" data-i18n="statMedals">Medali Emas Nasional</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">5S</div>
+              <div class="stat-label" data-i18n="statLean">Implementasi Lean</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">Python</div>
+              <div class="stat-label" data-i18n="statData">Data Analytics</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">ISO</div>
+              <div class="stat-label" data-i18n="statIso">Pelatihan 9001:2015</div>
+            </div>
+          </div>
+
+          <div class="hero-card-footer">
+            <p>
+              <strong data-i18n="heroCoreFocusLabel">Fokus Utama:</strong>
+              <span data-i18n="heroCoreFocusText">Pengorganisasian Area Kerja (Seiton & Seiketsu), Reduksi Waktu Setup Mesin, Exploratory Data Analysis (EDA), dan Pendampingan Akademik.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BAGIAN TENTANG SAYA ==================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="aboutTag">Ringkasan</span>
+          <h2 class="section-title" data-i18n="aboutTitle">Tentang Saya</h2>
+          <p class="section-subtitle" data-i18n="aboutSubtitle">Menghubungkan prinsip-prinsip teknik industri dengan analisis data modern dan manajemen organisasi.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p data-i18n="aboutP1">
+              Saya adalah seorang <strong>mahasiswa Teknik Industri di Institut Teknologi Nasional Bandung (ITENAS)</strong>
+              dengan fondasi kuat dalam perbaikan proses, manajemen operasional, dan pengambilan keputusan berbasis data.
+            </p>
+            <p data-i18n="aboutP2">
+              Pengalaman praktis saya mencakup implementasi <strong>metodologi 5S dan kitting system</strong> untuk
+              mengurangi waktu setup mesin bubut, melakukan analisis data eksploratif menggunakan <strong>Python (Pandas,
+                Matplotlib, Seaborn)</strong>, serta bertugas sebagai Asisten Laboratorium Fisika Dasar.
+            </p>
+            <p data-i18n="aboutP3">
+              Saya memiliki pola pikir analitis dan disiplin tinggi yang dikombinasikan dengan kepemimpinan organisasi sebagai Koordinator Divisi Penelitian & Materi HMTI ITENAS. Saya siap berkontribusi dalam inisiatif perbaikan berkelanjutan di lingkungan profesional.
+            </p>
+          </div>
+
+          <div class="about-highlights">
+            <div class="highlight-box">
+              <h4 data-i18n="highlight1Title">Perbaikan Proses & Implementasi 5S</h4>
+              <p data-i18n="highlight1Desc">Spesialis dalam mengidentifikasi inefisiensi setup, merancang rak kitting alat setup, dan menstandarisasi tata kelola tempat kerja.</p>
+            </div>
+            <div class="highlight-box">
+              <h4 data-i18n="highlight2Title">Data Analytics & Pemodelan Prediktif</h4>
+              <p data-i18n="highlight2Desc">Mahir dalam pemrosesan data Python, analisis data eksploratif (EDA), dan analisis perilaku pembelian pelanggan.</p>
+            </div>
+            <div class="highlight-box">
+              <h4 data-i18n="highlight3Title">Industrial HR & Koordinasi Program</h4>
+              <p data-i18n="highlight3Desc">Berpengalaman dalam administrasi praktikum akademik, bimbingan mahasiswa, dan koordinasi tim lintas fungsi.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BAGIAN KEAHLIAN & TEKNOLOGI ==================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="skillsTag">Kompetensi</span>
+          <h2 class="section-title" data-i18n="skillsTitle">Keahlian & Teknologi</h2>
+          <p class="section-subtitle" data-i18n="skillsSubtitle">Keahlian terintegrasi dalam alat teknis, metodologi teknik industri, dan soft skills.</p>
+        </div>
+
+        <!-- Tombol Filter Kategori -->
+        <div class="skills-filter">
+          <button class="filter-btn active" data-filter="all" data-i18n="filterAll">Semua Keahlian</button>
+          <button class="filter-btn" data-filter="ie" data-i18n="filterIE">Teknik Industri</button>
+          <button class="filter-btn" data-filter="data" data-i18n="filterData">Data & Teknis</button>
+          <button class="filter-btn" data-filter="hr" data-i18n="filterHR">Industrial HR & Soft Skills</button>
+          <button class="filter-btn" data-filter="tools" data-i18n="filterTools">Software & Tools</button>
+        </div>
+
+        <!-- Grid Kartu Keahlian -->
+        <div class="skills-grid">
+          <div class="skill-card" data-category="ie">
+            <div class="skill-header">
+              <span class="skill-name">Process Improvement</span>
+              <span class="skill-cat">IE Core</span>
+            </div>
+            <p class="skill-desc">Metodologi 5S, prinsip Seiton & Seiketsu, reduksi waktu setup, dan optimasi area kerja.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">5S</span>
+              <span class="skill-tag">Setup Reduction</span>
+              <span class="skill-tag">Lean</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="ie">
+            <div class="skill-header">
+              <span class="skill-name">Kitting System & Visual Management</span>
+              <span class="skill-cat">IE Core</span>
+            </div>
+            <p class="skill-desc">Alih fungsi rak penyimpanan, tata kelola alat setup, pelabelan standar, dan poster instruksi visual.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">Tool Kitting</span>
+              <span class="skill-tag">Visual Controls</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="data">
+            <div class="skill-header">
+              <span class="skill-name">Python Data Analytics</span>
+              <span class="skill-cat">Data</span>
+            </div>
+            <p class="skill-desc">Pra-pemrosesan data, Exploratory Data Analysis (EDA), visualisasi statistik, dan pemodelan prediktif.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">Pandas</span>
+              <span class="skill-tag">Matplotlib</span>
+              <span class="skill-tag">Seaborn</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="data">
+            <div class="skill-header">
+              <span class="skill-name">Microsoft Excel</span>
+              <span class="skill-cat">Data</span>
+            </div>
+            <p class="skill-desc">Formula lanjutan, PivotTable, VLOOKUP/XLOOKUP, validasi data, dan pelaporan kuantitatif.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">PivotTable</span>
+              <span class="skill-tag">Lookup Functions</span>
+              <span class="skill-tag">Data Validation</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="ie">
+            <div class="skill-header">
+              <span class="skill-name">Facility Layout & Operations</span>
+              <span class="skill-cat">IE Core</span>
+            </div>
+            <p class="skill-desc">Perencanaan Tata Letak Fasilitas, Ergonomi, Perencanaan & Pengendalian Produksi (PPC), Quality Control.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">Layout Planning</span>
+              <span class="skill-tag">Quality Control</span>
+              <span class="skill-tag">PPC</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="hr">
+            <div class="skill-header">
+              <span class="skill-name">Industrial Human Resources</span>
+              <span class="skill-cat">HR</span>
+            </div>
+            <p class="skill-desc">Perilaku Organisasi, Manajemen SDM, Perencanaan Organisasi, Dukungan Rekrutmen, Koordinasi Tim.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">Org Behavior</span>
+              <span class="skill-tag">HR Management</span>
+              <span class="skill-tag">Recruitment Support</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="tools">
+            <div class="skill-header">
+              <span class="skill-name">Software Teknik & CAD</span>
+              <span class="skill-cat">Tools</span>
+            </div>
+            <p class="skill-desc">Drafting 2D dan pemodelan 3D untuk komponen industri dan diagram alir proses.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">AutoCAD</span>
+              <span class="skill-tag">SOLIDWORKS</span>
+              <span class="skill-tag">MS Visio</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="tools">
+            <div class="skill-header">
+              <span class="skill-name">Alat Produktivitas & Digital</span>
+              <span class="skill-cat">Tools</span>
+            </div>
+            <p class="skill-desc">Dokumentasi, pelacakan proyek, desain visual, dan ruang kerja kolaboratif.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">Notion</span>
+              <span class="skill-tag">Google Workspace</span>
+              <span class="skill-tag">Canva</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="hr">
+            <div class="skill-header">
+              <span class="skill-name">Soft Skills & Komunikasi</span>
+              <span class="skill-cat">Soft Skills</span>
+            </div>
+            <p class="skill-desc">Berpikir analitis, pemecahan masalah, bimbingan mahasiswa, public speaking, koordinasi program, ketelitian.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">Problem Solving</span>
+              <span class="skill-tag">Mentorship</span>
+              <span class="skill-tag">Coordination</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BAGIAN PROYEK PILIHAN ==================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="projectsTag">Studi Kasus</span>
+          <h2 class="section-title" data-i18n="projectsTitle">Proyek Pilihan</h2>
+          <p class="section-subtitle" data-i18n="projectsSubtitle">Penerapan nyata prinsip-prinsip teknik industri dan pemodelan analitis.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Proyek 1 -->
+          <div class="project-card">
+            <div class="project-top">
+              <div class="project-meta">
+                <span class="badge">Process Improvement</span>
+                <span class="project-date">Mar 2026 – Sekarang</span>
+              </div>
+              <h3 class="project-title">Workplace Improvement Using 5S & Kitting System</h3>
+              <div class="project-org">PT Daya Inovasi Mandiri | Bandung, Jawa Barat</div>
+
+              <ul class="project-bullets">
+                <li>Melakukan observasi lapangan untuk mengidentifikasi inefisiensi waktu setup dan pergerakan operator pada mesin bubut.</li>
+                <li>Mengusulkan penataan 5S berfokus pada prinsip <strong>Seiton (Rapi)</strong> dan <strong>Seiketsu (Rawat)</strong>.</li>
+                <li>Merancang kitting system khusus dengan mengalihfungsikan rak penyimpanan menjadi tempat penyimpanan alat setup di dekat mesin.</li>
+                <li>Mengembangkan kontrol visual dan poster pengingat untuk menstandarisasi tata kelola alat.</li>
+              </ul>
+            </div>
+
+            <div class="project-tech">
+              <span class="skill-tag">5S Methodology</span>
+              <span class="skill-tag">Kitting System</span>
+              <span class="skill-tag">Visual Management</span>
+              <span class="skill-tag">Setup Reduction</span>
+              <button class="btn btn-sm btn-secondary open-project-modal btn-auto-left" data-project="5s-kitting" data-i18n="btnViewDetails">Lihat Detail</button>
+            </div>
+          </div>
+
+          <!-- Proyek 2 -->
+          <div class="project-card">
+            <div class="project-top">
+              <div class="project-meta">
+                <span class="badge">Data Analytics</span>
+                <span class="project-date">Mei 2025</span>
+              </div>
+              <h3 class="project-title">Customer Shopping Behavior Analysis Using Python</h3>
+              <div class="project-org">Institut Teknologi Nasional Bandung (ITENAS)</div>
+
+              <ul class="project-bullets">
+                <li>Mengumpulkan, membersihkan, dan memproses data belanja pelanggan menggunakan Python (Pandas/NumPy) untuk memastikan kualitas data.</li>
+                <li>Melakukan Exploratory Data Analysis (EDA) untuk mengidentifikasi pola pembelian, demografi, dan tren belanja musiman.</li>
+                <li>Membuat visualisasi data menggunakan <strong>Matplotlib</strong> dan <strong>Seaborn</strong> untuk penyampaian wawasan bisnis.</li>
+                <li>Menerapkan pemodelan prediktif untuk menganalisis pengambilan keputusan pelanggan dan mendukung segmentasi pasar.</li>
+              </ul>
+            </div>
+
+            <div class="project-tech">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">Pandas</span>
+              <span class="skill-tag">Matplotlib</span>
+              <span class="skill-tag">Seaborn</span>
+              <span class="skill-tag">Predictive Modeling</span>
+              <button class="btn btn-sm btn-secondary open-project-modal btn-auto-left" data-project="customer-analytics" data-i18n="btnViewDetails">Lihat Detail</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BAGIAN PENGALAMAN KERJA & ORGANISASI ==================== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="expTag">Perjalanan Karir</span>
+          <h2 class="section-title" data-i18n="expTitle">Pengalaman Kerja & Organisasi</h2>
+          <p class="section-subtitle" data-i18n="expSubtitle">Kepemimpinan, dukungan teknis, dan keunggulan operasional teruji di berbagai peran.</p>
+        </div>
+
+        <!-- Tombol Tab Pengalaman -->
+        <div class="exp-tabs">
+          <button class="exp-tab-btn active" data-target="exp-work" data-i18n="tabWork">Pengalaman Kerja & Magang</button>
+          <button class="exp-tab-btn" data-target="exp-org" data-i18n="tabOrg">Kepemimpinan Organisasi</button>
+        </div>
+
+        <!-- Grup Timeline Pengalaman Kerja -->
+        <div class="timeline-group" id="exp-work">
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <div class="timeline-header">
+                  <h3 class="timeline-role">Asisten Laboratorium Fisika Dasar</h3>
+                  <span class="timeline-period">Feb 2025 – Sekarang</span>
+                </div>
+                <div class="timeline-org">Institut Teknologi Nasional Bandung (ITENAS) | Bandung, Jawa Barat</div>
+                <div class="timeline-dept">Mendukung kegiatan laboratorium, pelaksanaan praktikum, dan pendampingan belajar mahasiswa.</div>
+
+                <ul class="timeline-list">
+                  <li>Membantu menyiapkan peralatan dan bahan laboratorium fisika untuk memastikan kelancaran sesi praktikum.</li>
+                  <li>Membimbing mahasiswa teknik selama kegiatan laboratorium dengan menjelaskan prosedur eksperimen dan protokol keselamatan.</li>
+                  <li>Mendukung administrasi laboratorium, pengorganisasian peralatan, dan dokumentasi praktikum.</li>
+                  <li>Berkolaborasi dengan asisten lab senior dan dosen untuk menjaga lingkungan belajar yang efektif.</li>
+                </ul>
+
+                <div class="skill-tags">
+                  <span class="skill-tag">Administrasi Lab</span>
+                  <span class="skill-tag">Bimbingan Mahasiswa</span>
+                  <span class="skill-tag">Protokol K3</span>
+                  <span class="skill-tag">Persiapan Alat</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <div class="timeline-header">
+                  <h3 class="timeline-role">Magang Bengkel Otomotif</h3>
+                  <span class="timeline-period">Jan 2022 – Apr 2022</span>
+                </div>
+                <div class="timeline-org">Bengkel Raihan Putra | Kab. Bandung, Jawa Barat</div>
+                <div class="timeline-dept">Perawatan Kendaraan dan Operasional Bengkel</div>
+
+                <ul class="timeline-list">
+                  <li>Membantu mekanik dalam melakukan perawatan rutin kendaraan dan perbaikan dasar termasuk sistem suspensi, pengereman, dan servis berkala.</li>
+                  <li>Membersihkan, merapikan, dan menyiapkan komponen kendaraan untuk mendukung efisiensi perbaikan.</li>
+                  <li>Merawat peralatan dan perkakas bengkel untuk memastikan lingkungan kerja yang bersih, rapi, dan aman.</li>
+                  <li>Mengembangkan keterampilan kerja tim, disiplin, dan pemecahan masalah mekanis secara langsung.</li>
+                </ul>
+
+                <div class="skill-tags">
+                  <span class="skill-tag">Perawatan Kendaraan</span>
+                  <span class="skill-tag">5S Bengkel</span>
+                  <span class="skill-tag">Manajemen Alat</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <div class="timeline-header">
+                  <h3 class="timeline-role">Casual Banquet Service</h3>
+                  <span class="timeline-period">Jun 2026</span>
+                </div>
+                <div class="timeline-org">Tebu Hotel | Bandung, Jawa Barat</div>
+                <div class="timeline-dept">Departemen Banquet Service</div>
+
+                <ul class="timeline-list">
+                  <li>Mendukung penataan ruang banquet dan persiapan acara sesuai dengan standar operasional yang ketat.</li>
+                  <li>Menyiapkan penataan makanan dan minuman, kudapan, serta kompartemen sebelum acara dimulai.</li>
+                  <li>Membantu pembersihan pasca-acara dan pemulihan fasilitas untuk memastikan kesiapan operasional berikutnya.</li>
+                </ul>
+
+                <div class="skill-tags">
+                  <span class="skill-tag">Operasional Acara</span>
+                  <span class="skill-tag">Kesiapan Operasional</span>
+                  <span class="skill-tag">Koordinasi Tim</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Grup Timeline Kepemimpinan Organisasi -->
+        <div class="timeline-group" id="exp-org" class="hidden-group">
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <div class="timeline-header">
+                  <h3 class="timeline-role">Koordinator Divisi Penelitian & Materi</h3>
+                  <span class="timeline-period">Des 2025 – Feb 2026</span>
+                </div>
+                <div class="timeline-org">Himpunan Mahasiswa Teknik Industri (HMTI) ITENAS | Bandung, Jawa Barat</div>
+                <div class="timeline-dept">Kepemimpinan Program Ilmiah & Koordinasi Lintas Fungsi</div>
+
+                <ul class="timeline-list">
+                  <li>Mengkoordinasikan Divisi Penelitian & Materi dalam merencanakan dan melaksanakan program ilmiah organisasi.</li>
+                  <li>Mengembangkan materi pembelajaran terstruktur dengan menyelaraskan isi program sesuai regulasi organisasi dan kebutuhan peserta.</li>
+                  <li>Mengorganisasi dan mengawasi anggota divisi untuk memastikan penyelesaian tanggung jawab tepat waktu.</li>
+                  <li>Berkolaborasi dengan koordinator divisi lain dan Ketua Program untuk menyinkronkan eksekusi program.</li>
+                  <li>Mempresentasikan rencana pelaksanaan dan berkoordinasi dengan pemangku kepentingan eksternal.</li>
+                </ul>
+
+                <div class="skill-tags">
+                  <span class="skill-tag">Perencanaan Program</span>
+                  <span class="skill-tag">Kepemimpinan Lintas Fungsi</span>
+                  <span class="skill-tag">Pengembangan Materi</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <div class="timeline-header">
+                  <h3 class="timeline-role">Anggota Divisi Media & Penilaian</h3>
+                  <span class="timeline-period">Feb 2025 – Sekarang</span>
+                </div>
+                <div class="timeline-org">Laboratorium Fisika Dasar ITENAS | Bandung, Jawa Barat</div>
+                <div class="timeline-dept">Manajemen Media, Administrasi Akademik & Komunikasi Internal</div>
+
+                <ul class="timeline-list">
+                  <li>Merancang materi publikasi digital, termasuk poster promosi, konten media sosial, dan kampanye Open Recruitment.</li>
+                  <li>Mengelola akun Instagram resmi laboratorium sebagai saluran komunikasi utama bagi peserta praktikum.</li>
+                  <li>Mempublikasikan hasil praktikum dan mengelola catatan penilaian mahasiswa untuk memastikan akurasi nilai.</li>
+                  <li>Mengembangkan dokumentasi organisasi termasuk materi komunikasi visual dan struktur tim.</li>
+                </ul>
+
+                <div class="skill-tags">
+                  <span class="skill-tag">Desain Media</span>
+                  <span class="skill-tag">Nilai Akademik</span>
+                  <span class="skill-tag">Komunikasi Internal</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BAGIAN PENDIDIKAN & SERTIFIKASI ==================== -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="eduTag">Kualifikasi</span>
+          <h2 class="section-title" data-i18n="eduTitle">Pendidikan & Sertifikasi</h2>
+          <p class="section-subtitle" data-i18n="eduSubtitle">Latar belakang akademik, pelatihan profesional, dan sertifikasi industri.</p>
+        </div>
+
+        <div class="credentials-grid">
+          <!-- Kolom Pendidikan Akademik -->
+          <div>
+            <h3 class="cred-column-title">
+              <svg class="cred-icon" viewBox="0 0 24 24">
+                <path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3L1 9l11 6 9-4.91V17h2V9L12 3z" />
+              </svg>
+              <span data-i18n="eduColTitle">Latar Belakang Akademik</span>
+            </h3>
+
+            <div class="cred-card">
+              <h4 class="cred-title">Institut Teknologi Nasional Bandung (ITENAS)</h4>
+              <div class="cred-subtitle">Sarjana Teknik Industri (Prakiraan Kelulusan: 2027)</div>
+              <div class="cred-date">Sep 2023 – Sekarang | Bandung, Jawa Barat</div>
+
+              <div class="cred-desc">
+                <p><strong>Beasiswa:</strong> Penerima <strong>Program Beasiswa KIP Kuliah (2023–2027)</strong>.</p>
+                <p><strong>Mata Kuliah Relevan:</strong> Penelitian Operasional, Perencanaan & Pengendalian Produksi (PPC), Perencanaan Tata Letak Fasilitas, Ergonomi, Quality Control, Manajemen Rantai Pasok, Data Analytics, Proses Manufaktur, Desain & Manajemen Organisasi Industri, Perilaku Organisasi.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kolom Sertifikasi Profesional -->
+          <div>
+            <h3 class="cred-column-title">
+              <svg class="cred-icon" viewBox="0 0 24 24">
+                <path
+                  d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z" />
+              </svg>
+              <span data-i18n="certColTitle">Sertifikasi Profesional</span>
+            </h3>
+
+            <div class="cred-card">
+              <h4 class="cred-title">ISO 9001:2015 di Industri Pangan</h4>
+              <div class="cred-subtitle">Diterbitkan oleh Makin Ahli</div>
+              <div class="cred-date">Diterbitkan: Juli 2025</div>
+              <div class="cred-desc">Menyelesaikan pelatihan prinsip Sistem Manajemen Mutu ISO 9001:2015 dan penerapannya dalam jaminan mutu industri pangan.</div>
+            </div>
+
+            <div class="cred-card">
+              <h4 class="cred-title">Ignite Bootcamp – Venture Idea Development</h4>
+              <div class="cred-subtitle">Diterbitkan oleh Wadhwani Foundation</div>
+              <div class="cred-date">Diterbitkan: Januari 2026</div>
+              <div class="cred-desc">Menyelesaikan bootcamp intensif 10 jam yang mencakup ideasi bisnis, pembuatan prototipe cepat, pemodelan bisnis, dan perencanaan keuangan.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BAGIAN PENGHARGAAN & PRESTASI ==================== -->
+    <section class="section" id="awards">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="awardsTag">Apresiasi</span>
+          <h2 class="section-title" data-i18n="awardsTitle">Penghargaan & Prestasi</h2>
+          <p class="section-subtitle" data-i18n="awardsSubtitle">Penghargaan kompetisi tingkat nasional dan pencapaian akademik.</p>
+        </div>
+
+        <div class="awards-grid">
+          <div class="award-card">
+            <div class="award-icon">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2L9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2z" />
+              </svg>
+            </div>
+            <div class="award-date">Des 2024</div>
+            <h3 class="award-title">Peraih Medali Emas (Predikat A+)</h3>
+            <div class="award-org">Kompetisi Sains Akademik Nasional (KSAN) 2024</div>
+            <p class="award-desc">Meraih Medali Emas dalam <strong>kategori Kimia</strong> tingkat nasional yang diselenggarakan di Yogyakarta oleh Generasi Maju Indonesia (GEMANESIA).</p>
+          </div>
+
+          <div class="award-card">
+            <div class="award-icon">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2L9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2z" />
+              </svg>
+            </div>
+            <div class="award-date">Feb 2024</div>
+            <h3 class="award-title">Peraih Medali Emas (Predikat A+)</h3>
+            <div class="award-org">Indonesian Science Olympiad (ISO) 2024</div>
+            <p class="award-desc">Meraih Medali Emas dalam <strong>kategori Ekonomi</strong> tingkat nasional yang diselenggarakan di Sumatera Utara oleh Yayasan Berlian Hati Mulia.</p>
+          </div>
+
+          <div class="award-card">
+            <div class="award-icon">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M19 5h-2V3H7v2H5c-1.1 0-2 .9-2 2v1c0 2.55 1.92 4.63 4.39 4.94A5.01 5.01 0 0 0 11 15.9v2.1H8v2h8v-2h-3v-2.1c2.12-.39 3.79-2.02 4.39-4.24C19.08 11.37 21 9.3 21 7V5c0-1.1-.9-2-2-2zM5 8V7h2v3.82C5.84 10.4 5 9.3 5 8zm14 0c0 1.3-.84 2.4-2 2.82V7h2v1z" />
+              </svg>
+            </div>
+            <div class="award-date">Apr 2024</div>
+            <h3 class="award-title">Peserta Seleksi Wilayah</h3>
+            <div class="award-org">ON MIPA 2024 (Kemendikbudristek BPTI)</div>
+            <p class="award-desc">Berpartisipasi dalam tahap seleksi wilayah ON MIPA 2024 – <strong>kategori Biologi</strong> di Universitas Hasanuddin, Sulawesi Selatan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BAGIAN KONTAK & FOOTER ==================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="contactTag">Hubungi Saya</span>
+          <h2 class="section-title" data-i18n="contactTitle">Kontak & Kolaborasi</h2>
+          <p class="section-subtitle" data-i18n="contactSubtitle">Terbuka untuk peluang Remote HR, magang Teknik Industri, dan kolaborasi penelitian.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Kartu Saluran Kontak Langsung -->
+          <div>
+            <div class="contact-info-list">
+              <div class="contact-card-item">
+                <div class="contact-icon-box">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                  </svg>
+                </div>
+                <div class="contact-details">
+                  <label data-i18n="labelEmail">Alamat Email</label>
+                  <p>sgumilang70@gmail.com</p>
+                </div>
+                <button class="copy-btn" data-copy="sgumilang70@gmail.com" data-i18n="btnCopy">Salin</button>
+              </div>
+
+              <div class="contact-card-item">
+                <div class="contact-icon-box">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                  </svg>
+                </div>
+                <div class="contact-details">
+                  <label data-i18n="labelPhone">Telepon / WhatsApp</label>
+                  <p>+62 858-6158-0812</p>
+                </div>
+                <button class="copy-btn" data-copy="+6285861580812" data-i18n="btnCopy">Salin</button>
+              </div>
+
+              <div class="contact-card-item">
+                <div class="contact-icon-box">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.7a1.62 1.62 0 1 0 0 3.24 1.62 1.62 0 0 0 0-3.24z" />
+                  </svg>
+                </div>
+                <div class="contact-details">
+                  <label data-i18n="labelLinkedin">Profil LinkedIn</label>
+                  <p>linkedin.com/in/surya-gumilang</p>
+                </div>
+                <a href="https://linkedin.com/in/surya-gumilang" target="_blank" rel="noopener"
+                  class="copy-btn btn-visit" data-i18n="btnVisit">Kunjungi</a>
+              </div>
+
+              <div class="contact-card-item">
+                <div class="contact-icon-box">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                  </svg>
+                </div>
+                <div class="contact-details">
+                  <label data-i18n="labelLocation">Lokasi</label>
+                  <p data-i18n="heroLocation">Bandung, Jawa Barat, Indonesia</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Formulir Pesan Langsung -->
+          <form class="contact-form" id="contact-form">
+            <h3 class="form-title" data-i18n="formTitle">Kirim Pesan</h3>
+
+            <div class="form-group">
+              <label class="form-label" for="sender-name" data-i18n="labelName">Nama Anda</label>
+              <input type="text" id="sender-name" class="form-input" placeholder="Contoh: Budi Santoso" data-i18n-placeholder="placeholderName" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="sender-email" data-i18n="labelSenderEmail">Email Anda</label>
+              <input type="email" id="sender-email" class="form-input" placeholder="Contoh: budi@perusahaan.com" data-i18n-placeholder="placeholderEmail" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="sender-subject" data-i18n="labelSubject">Subjek</label>
+              <input type="text" id="sender-subject" class="form-input" placeholder="Contoh: Peluang Magang HR" data-i18n-placeholder="placeholderSubject" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="sender-message" data-i18n="labelMessage">Pesan</label>
+              <textarea id="sender-message" class="form-textarea" placeholder="Tuliskan pertanyaan atau pesan Anda di sini..." data-i18n-placeholder="placeholderMessage" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" data-i18n="btnSendMessage">Kirim Pesan</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================================================
+       MODAL WINDOW DETAIL PROYEK
+       ========================================================================== -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close-btn" id="modal-close" aria-label="Tutup modal">&times;</button>
+      <div id="modal-period" class="modal-period"></div>
+      <h2 id="modal-title" class="modal-title"></h2>
+      <div id="modal-org" class="modal-org"></div>
+
+      <p id="modal-summary" class="modal-summary"></p>
+
+      <h4 class="modal-section-heading">Pencapaian & Langkah Utama:</h4>
+      <ul id="modal-highlights" class="project-bullets"></ul>
+
+      <h4 class="modal-tags-heading">Kompetensi & Alat Yang Diterapkan:</h4>
+      <div id="modal-tags" class="skill-tags"></div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-text" data-i18n="footerText">
+        © 2026 Website Portofolio Surya Gumilang Saputra.
+      </div>
+      <div class="footer-links">
+        <a href="#hero" class="footer-link" data-i18n="footerBackTop">Kembali ke atas ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       IMPOR MODUL JAVASCRIPT (Dimuat sesuai urutan fungsional)
+       ========================================================================== -->
+  <script src="js/data.js"></script> <!-- 1. Penyimpanan Data Konten Utama -->
+  <script src="js/i18n.js"></script> <!-- 2. Dukungan Multi-Bahasa ID/EN -->
+  <script src="js/theme.js"></script> <!-- 3. Pengubah Tema Gelap/Terang -->
+  <script src="js/navigation.js"></script> <!-- 4. Menu Mobile & Sorotan Link Aktif -->
+  <script src="js/skills-filter.js"></script> <!-- 5. Filter Keahlian & Tab Pengalaman -->
+  <script src="js/project-modal.js"></script> <!-- 6. Popup Detail Proyek -->
+  <script src="js/contact-utils.js"></script> <!-- 7. Salin Papan Klip & Formulir Kontak -->
+  <script src="script.js"></script> <!-- 8. Inisiator Utama -->
+</body>
+
+</html>

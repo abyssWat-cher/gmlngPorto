@@ -1,0 +1,104 @@
+/* ==========================================================================
+   PEMBERITAHUAN PENGEMBANG: SISTEM DESAIN & TEMA WARNA (css/variables.css)
+   ==========================================================================
+   File ini berisi semua variabel warna, pengaturan font, bayangan, dan radius.
+   Untuk mengubah warna atau jenis font di seluruh situs, ubah nilai di bawah ini.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Impor Jenis Font (Google Fonts)
+   -------------------------------------------------------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* --------------------------------------------------------------------------
+   2. Token Desain Tema Terang (Tema Bawaan)
+   -------------------------------------------------------------------------- */
+:root {
+  /* Warna Latar Belakang */
+  --bg-body: #f8fafc;            /* Latar belakang halaman utama */
+  --bg-surface: #ffffff;         /* Latar belakang kartu & kontainer */
+  --bg-surface-hover: #f1f5f9;   /* Latar belakang saat kursor diarahkan (hover) */
+  --bg-subtle: #edf2f7;          /* Warna isian latar sekunder */
+  --bg-accent-soft: #e0f2fe;     /* Warna lembut biru langit */
+  
+  /* Warna Garis Tepi (Border) */
+  --border-subtle: #e2e8f0;       /* Garis tepi abu-abu terang */
+  --border-strong: #cbd5e1;       /* Garis tepi interaktif lebih gelap */
+  
+  /* Warna Teks */
+  --text-heading: #0f172a;        /* Hitam slate gelap untuk judul */
+  --text-body: #334155;           /* Abu-abu nyaman untuk teks paragraf */
+  --text-muted: #64748b;          /* Abu-abu sedang untuk sub-judul & info meta */
+  --text-inverse: #ffffff;        /* Teks putih pada tombol gelap */
+  
+  /* Palet Biru Langit (Sky Blue) */
+  --sky-primary: #0284c7;        /* Warna utama biru langit */
+  --sky-hover: #0369a1;          /* Biru langit lebih gelap saat hover */
+  --sky-light: #38bdf8;          /* Biru langit aksen terang */
+  --sky-tint: #f0f9ff;           /* Isian kontainer biru langit sangat terang */
+  --sky-border: #bae6fd;         /* Warna border biru langit terang */
+  
+  /* Warna Status & Badge */
+  --badge-bg: #e0f2fe;
+  --badge-text: #0369a1;
+  
+  /* Bayangan Elevasi (Tampak Bersih & Modern - Tanpa Efek Neon) */
+  --shadow-xs: 0 1px 2px 0 rgba(15, 23, 42, 0.05);
+  --shadow-sm: 0 2px 4px 0 rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 6px 16px -2px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 16px 32px -4px rgba(15, 23, 42, 0.1);
+
+  /* Keluarga Tipografi */
+  --font-heading: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  
+  /* Waktu Transisi Animasi */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-slow: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Lengkungan Sudut (Border Radius) */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+}
+
+/* --------------------------------------------------------------------------
+   3. Pengaturan Tema Gelap (Aktif ketika <html data-theme="dark">)
+   -------------------------------------------------------------------------- */
+[data-theme="dark"] {
+  /* Warna Latar Belakang Tema Gelap */
+  --bg-body: #090d16;            /* Latar belakang hitam gelap */
+  --bg-surface: #111726;         /* Latar belakang kartu biru-hitam gelap */
+  --bg-surface-hover: #192238;   /* Latar belakang kartu saat hover */
+  --bg-subtle: #1e293b;          /* Isian gelap untuk tag & statistik */
+  --bg-accent-soft: #0c2a40;     /* Akses biru gelap lembut */
+  
+  /* Warna Garis Tepi Tema Gelap */
+  --border-subtle: #1e293b;
+  --border-strong: #334155;
+  
+  /* Warna Teks Tema Gelap */
+  --text-heading: #f8fafc;        /* Putih gading untuk judul utama */
+  --text-body: #94a3b8;           /* Slate terang untuk teks paragraf */
+  --text-muted: #64748b;          /* Abu-abu slate untuk metadata */
+  --text-inverse: #0f172a;
+  
+  /* Palet Biru Langit Tema Gelap */
+  --sky-primary: #38bdf8;        /* Biru langit terang untuk kontras tema gelap */
+  --sky-hover: #7dd3fc;          /* Biru lebih terang saat hover */
+  --sky-light: #0284c7;
+  --sky-tint: #071e30;
+  --sky-border: #0c4a6e;
+  
+  /* Badge Tema Gelap */
+  --badge-bg: #0c2a40;
+  --badge-text: #38bdf8;
+  
+  /* Bayangan Tema Gelap */
+  --shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 2px 4px 0 rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 6px 18px 0 rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 16px 36px 0 rgba(0, 0, 0, 0.6);
+}
